@@ -1,0 +1,20 @@
+{
+  "name": "domutils",
+  "version": "4.1.2",
+  "private": true,
+  "description": "Compatibility shim: patched domutils 4.1.2 plus helpers cheerio 1.2 still imports from domutils 3.",
+  "license": "BSD-2-Clause",
+  "type": "module",
+  "main": "./index.cjs",
+  "module": "./index.js",
+  "exports": {
+    ".": {
+      "import": "./index.js",
+      "require": "./index.cjs"
+    }
+  },
+  "dependencies": {
+    "domhandler": "^5.0.3",
+    "domutils-v4": "npm:domutils@4.1.2"
+  }
+}

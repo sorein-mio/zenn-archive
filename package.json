@@ -15,12 +15,16 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "domutils": "file:vendor/domutils-compat",
     "zenn-cli": "^0.5.7"
   },
   "devDependencies": {
     "@qiita/qiita-cli": "^1.10.0"
   },
   "overrides": {
-    "js-yaml": "5.5.0"
+    "css-what": "8.1.0",
+    "domutils": "$domutils",
+    "js-yaml": "5.5.0",
+    "parse5": "8.1.1"
   }
 }
